@@ -1,26 +1,9 @@
 [plugin]
-id = "com.example.boilerplate"
-name = "Boilerplate Plugin"
+id = "library.statsbar.expander"
+name = "Library Statsbar Expander"
 version = "1.0.0"
-author = "Millennium"
-description = "A template plugin for Millennium."
-
-[assets]
-# reference resources to be included inside the plugin at compile time
-resources=["resources/**/*"]
-
-# THE BELOW IS NOT YET IMPLEMENTED IN MILLENNIUM
-# --------------------
-# A simple script that returns a tuple [boolean: ok, string: error].
-# ok = plugin is usable on the current platform/environment
-# error = the error message if !ok
-# ex: jit.os == "Windows"
-# [preload]
-# entry = "preload.lua"
-
-[backend]
-entry = "backend/main.lua"
-sources = ["backend/**/*.lua"]
+author = "UnculturedHack"
+description = "Dynamically resizes the statsbar for each game's library page to ensure all items are visible."
 
 [frontend]
 entry = "frontend/index.tsx"
@@ -34,12 +17,6 @@ entry = "frontend/index.tsx"
 # All imports to "react" get hooked and replaced with window.SOME_FAKE_REACT.
 # import { useEffect } from "react";
 # useEffect() -> window.SOME_FAKE_REACT.useEffect() at runtime
-
-[webkit]
-entry = "webview/preload.ts"
-
-# [webkit.globals]
-# same as frontend.globals
 
 [compiler]
 # output path
